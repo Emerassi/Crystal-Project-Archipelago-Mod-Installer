@@ -972,6 +972,12 @@
     "Classification": "TELEPORT_STONE"
   },
   {
+    "ItemId": 611,
+    "Name": "Equipment - Rebirth Earrings",
+    "CategoryCode": "ItemClassification.progression",
+    "Classification": "EQUIPMENT"
+  },
+  {
     "ItemId": 198,
     "Name": "Scholar - Reverse Polarity",
     "CategoryCode": "ItemClassification.progression",
