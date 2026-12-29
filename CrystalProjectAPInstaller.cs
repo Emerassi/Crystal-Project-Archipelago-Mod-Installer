@@ -132,7 +132,7 @@ class CrystalProjectAPInstaller
 					string exeAfterHashString = BitConverter.ToString(md5.ComputeHash(crystalProjectAfterStream)).Replace("-", "").ToLower();
 					crystalProjectAfterStream.Dispose();
 
-					if (exeAfterHashString != archipelagoModdedVersionString)
+                    if (exeAfterHashString != archipelagoModdedVersionString)
 					{
 						Console.Error.WriteLine("\nSomething went wrong and the final version does not have the correct file hash.  Verify File Integrity in Steam and try again, or contact the developers.\n");
 						Exit();
